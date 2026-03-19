@@ -99,7 +99,7 @@ h1 {
   flex: 1;
 }
 
-.remover {
+.deletar {
   background: none;
   border: none;
   cursor: pointer;
@@ -111,6 +111,6 @@ h1 {
   transition: color 0.15s;
 }
 
-.remover:hover {
+.deletar:hover {
   color: #1a1a1a;
 }
